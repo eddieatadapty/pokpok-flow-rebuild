@@ -1,0 +1,81 @@
+{
+ "flows": [
+  {
+   "channel": "Meta",
+   "headline": "Better screen time starts here.",
+   "paywall_opens_on": "“Alex’s toy chest is ready”, the year at $45.99 with 7 days free, $3.83 a month",
+   "note": "asks “What does your little one love to do?” and plays Busy Board before any price; ✕ offers Pok Pok Lifetime at $89.99"
+  },
+  {
+   "channel": "Meta",
+   "headline": "Every parent’s travel hack",
+   "paywall_opens_on": "4.7 stars from 26K US ratings and two flight reviews above the plans",
+   "note": "asks where the child plays first and shows Town playing in airplane mode before any price; ✕ offers 1 Month at $9.99"
+  },
+  {
+   "channel": "Apple Ads",
+   "term": "kids learning games",
+   "headline": "Montessori-inspired educational toys",
+   "paywall_opens_on": "“Learning through play, for a 3-year-old” over a Yearly / Monthly switch",
+   "note": "asks the child’s age and stacks your Blocks into a tower before any price"
+  }
+ ],
+ "prices": {
+  "yearly": "$45.99",
+  "monthly": "$9.99",
+  "lifetime": "$89.99",
+  "trial": "7 days",
+  "source": "US App Store In-App Purchases (“Pok Pok Annual”, “Pok Pok Monthly”, “Pok Pok Lifetime”); 7-day trial from their paywall"
+ },
+ "today": {
+  "text": "every install types a nickname, picks a birthday and three loves, meets a notification ask, two review asks and a loader, then the Grown-Ups gate and “Select your plan”, before the child plays a single toy",
+  "source": "audit_frames"
+ },
+ "asks": [
+  "What does your little one love to do?",
+  "Where will your little one play first?",
+  "How old is your little one?"
+ ],
+ "paywall": {
+  "headline": "Select your plan",
+  "uses_answers": false
+ },
+ "rebuild": "each ad opens its own welcome and one question, the child plays one toy before the Grown-Ups gate, and the paywall names what the parent picked",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Let them play one toy before the price",
+   "screen": "First play",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "Name the toy chest they just picked",
+   "screen": "Paywall",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 3,
+   "title": "Ask for notifications and stars after the first play",
+   "screen": "In the app",
+   "outcome": "CR +10–15%"
+  },
+  {
+   "n": 4,
+   "title": "Say the yearly price plainly, with parents beside it",
+   "screen": "Paywall",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 5,
+   "title": "Catch the parents who close the paywall",
+   "screen": "Offer on close",
+   "outcome": "ARPU +10–15%"
+  }
+ ],
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "url": "https://eddieatadapty.github.io/pokpok-flow-rebuild/"
+}
